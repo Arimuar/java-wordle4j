@@ -8,4 +8,3 @@ public class WordleDictionaryException extends RuntimeException {
         super(message, cause);
     }
 }
-
