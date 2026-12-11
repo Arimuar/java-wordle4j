@@ -59,6 +59,7 @@ public class Wordle {
             e.printStackTrace();
         }
     }
+
     private static void printRules() {
         System.out.println("Старт игры Wordle");
         System.out.println("Правила игры: ");
