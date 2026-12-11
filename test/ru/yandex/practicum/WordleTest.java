@@ -15,14 +15,15 @@ class WordleTest {
     private WordleGame game;
     private PrintWriter log;
 
-   private static final List<String> WORDS = List.of( "герой", "гонец", "поезд", "слово", "добро",
-           "актер", "терка", "олово", "молот", "поток");
+    private static final List<String> WORDS = List.of("герой", "гонец", "поезд", "слово", "добро",
+            "актер", "терка", "олово", "молот", "поток");
 
-   @BeforeEach
+    @BeforeEach
     void setUp() {
-       log = new PrintWriter(System.out);
-       game = new WordleGame(new WordleDictionary(WORDS), 6, log);
-   }
+        log = new PrintWriter(System.out);
+        game = new WordleGame(new WordleDictionary(WORDS), 6, log);
+    }
+
     @Test
     void constructorRejectsNullDictionary() {
         boolean thrown = false;
